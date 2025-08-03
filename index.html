@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>YouTube</title>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+        <link href="https://cdn.jsdelivr.net/npm/remixicon@3.2.0/fonts/remixicon.css" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet"/>
+        <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+    </head>
+<!-- ------------------ Header Starts Here ------------------ -->
+    <body>
+        <div class="header">
+            <div class="logo-container">
+                <i class="ri-menu-line" id="menu-toggle" style="cursor: pointer; font-size: 24px; color: white;"></i>
+                <a href="" class="logo">
+                    <div class="logo-img">
+                        <img src="img/logo.png" alt="" class="src">
+                    </div>
+                    <h1 id="logo-txt">YouTube</h1>
+                </a>
+            </div>
+            <div class="search-container">
+                <form action="" class="search-form">
+                  <input type="text" placeholder="Search">
+                  <button type="submit" class="search-btn"><i class="ri-search-line"></i></button>
+                </form>
+                <button class="mic"><i class="ri-mic-fill"></i></button>
+                <button class="search-icon-mobile"><i class="ri-search-line"></i></button>
+            </div>
+            <div class="profile-container">
+                <i class="ri-video-add-line"></i>
+                <i class="ri-grid-fill"></i>
+                <i class="ri-notification-4-line"></i>
+                <div class="profile-box">
+                    <img src="img/logo1.png" alt="">
+                </div>
+            </div>
+        </div>
+      <!-- -------------------- Body Container Starts Here ------------  -->
+        <div class="body-container">
+            <!-- ------------ Sidebar starts Here ---------- -->
+            <div id="sidebar" class="sidebar">
+                <div class="sidebar-items">
+                    <!-- ------------------Main Items---------------- -->
+                    <a href="#" class="sidebar-item">
+                        <div class="sidebar-icon-group"><i class="ri-home-5-line"></i><span>Home</span></div>
+                    </a>
+                    <a href="#" class="sidebar-item">
+                        <div class="sidebar-icon-group"><i class="ri-wireless-charging-line"></i><span>Shorts</span></div>
+                    </a>
+                    <a href="#" class="sidebar-item">
+                        <div class="sidebar-icon-group"><i class="ri-rss-line"></i><span>Subscriptions</span></div>
+                    </a>
+                    <div class="sidebar-item you-item collapsed-only">
+                        <div class="sidebar-icon-group"><i class="ri-account-circle-line"></i><span>You</span></div>
+                    </div>
+
+                    <!-- ------------ Collapsible Section----------- -->
+                    <div class="sidebar-collapsible">
+                        <hr>
+                        <a href="#" class="sidebar-item">
+                            <div class="sidebar-icon-group"><i class="ri-compass-3-line"></i><span>Explore</span></div>
+                        </a>
+                        <a href="#" class="sidebar-item">
+                            <div class="sidebar-icon-group"><i class="ri-history-fill"></i><span>History</span></div>
+                        </a>
+                        <a href="#" class="sidebar-item">
+                            <div class="sidebar-icon-group"><i class="ri-time-line"></i><span>Watch Later</span></div>
+                        </a>
+                        <a href="#" class="sidebar-item">
+                            <div class="sidebar-icon-group"><i class="ri-play-list-2-fill"></i><span>Playlist</span></div>
+                        </a>
+
+                        <!-- --------------- Show more toggle----------- -->
+                        <button class="sidebar-item show-more-toggle" onclick="toggleMore()">
+                           <div class="sidebar-icon-group"><i class="ri-arrow-down-s-line"></i><span>Show more</span></div>
+                        </button>
+                        <!-- --------------Hidden extra items------------ -->
+                        <div id="sidebarMore" class="sidebar-more hidden">
+                            <a href="#" class="sidebar-item">
+                               <div class="sidebar-icon-group"><i class="ri-film-line"></i><span>Movies & TV</span></div>
+                            </a>
+                            <a href="#" class="sidebar-item">
+                               <div class="sidebar-icon-group"><i class="ri-music-line"></i><span>Music</span></div>
+                            </a>
+                            <a href="#" class="sidebar-item">
+                               <div class="sidebar-icon-group"><i class="ri-gamepad-line"></i><span>Gaming</span></div>
+                            </a>
+                            <a href="#" class="sidebar-item">
+                                <div class="sidebar-icon-group"><i class="ri-live-line"></i><span>Live</span></div>
+                            </a>
+                            <a href="#" class="sidebar-item">
+                               <div class="sidebar-icon-group"><i class="ri-trophy-fill"></i><span>Sports</span></div>
+                            </a>
+                            <a href="#" class="sidebar-item">
+                               <div class="sidebar-icon-group"><i class="ri-news-line"></i><span>News</span></div>
+                            </a>
+                            <a href="#" class="sidebar-item">
+                               <div class="sidebar-icon-group"><i class="ri-signal-tower-fill"></i><span>Podcasts</span></div>
+                            </a>
+                        </div>
+                        <hr /><br />
+                        <h4 class="more">More from YouTube</h4>
+                        <a href="#" class="sidebar-item">
+                            <div class="sidebar-icon-group"><i class="ri-youtube-fill"></i><span>YouTube Premium</span></div>
+                        </a>
+                        <a href="#" class="sidebar-item">
+                           <div class="sidebar-icon-group"><i class="ri-tv-line"></i><span>YouTube TV</span></div>
+                        </a>
+                        <a href="#" class="sidebar-item">
+                            <div class="sidebar-icon-group"><i class="ri-mv-line"></i><span>YouTube Music</span></div>
+                        </a>
+                        <a href="#" class="sidebar-item">
+                            <div class="sidebar-icon-group"><i class="ri-tv-2-line"></i><span>YouTube Kids</span></div>
+                        </a>
+                        <hr/>
+                        <a href="#" class="sidebar-item">
+                            <div class="sidebar-icon-group"><i class="ri-settings-5-line"></i><span>Settings</span></div>
+                        </a>
+                        <a href="#" class="sidebar-item">
+                           <div class="sidebar-icon-group"><i class="ri-flag-line"></i><span>Report history</span></div>
+                        </a>
+                        <a href="#" class="sidebar-item">
+                            <div class="sidebar-icon-group"><i class="ri-question-line"></i><span>Help</span></div>
+                        </a>
+                         <a href="#" class="sidebar-item">
+                           <div class="sidebar-icon-group"><i class="ri-feedback-line"></i><span>Send feedback</span></div>
+                        </a>
+                    </div>
+                </div>
+            </div> <!--Sidebar end tag -->
+            <!-- ------- Content starts Here --------- -->
+            
+                <div class="chips-bar">
+                    <div class="chips-container">
+                            <button class="scroll-btn left"><i class="ri-arrow-left-s-line"></i></button>
+                            <div class="chips-wrapper">
+                                <div class="chip"><p>All</p></div>
+                                <div class="chip"><p>Object-oriented programming</p></div>
+                                <div class="chip"><p>Podcasts</p></div>
+                                <div class="chip"><p>Telugu cinema</p></div>
+                                <div class="chip"><p>Live</p></div>
+                                <div class="chip"><p>Tamil Cinema</p></div>
+                                <div class="chip"><p>Gaming</p></div>
+                                <div class="chip"><p>Portfolios</p></div>
+                                <div class="chip"><p>Mixes</p></div>
+                                <div class="chip"><p>Romantic comedies</p></div>
+                                <div class="chip"><p>Information</p></div>
+                                <div class="chip"><p>Vocal Music</p></div>
+                                <div class="chip"><p>Tourist</p></div>
+                                <div class="chip"><p>New to you</p></div>
+                            </div> 
+                            <button class="scroll-btn right"><i class="ri-arrow-right-s-line"></i></button>   
+                    </div>
+                </div><!-- chips-bar end tag --> 
+
+                <!-- -----------------------Video Body Conatiner ---------------------------- -->
+                <div class="content">
+                    <div class="video-container">
+                    <!-- Video Card 1 -->
+                        <div class="video-card">
+                            <a href="https://youtu.be/FwTup2v7t3k?si=krLSEjjb3UuQvOGC" rel="noopener noreferrer">
+                                <div class="thumbnail">
+                                    <img src="img/thumb1.png" alt="Video thumbnail 1">
+                                </div>
+                            </a>
+                            <div class="video-info">
+                                <a href="https://www.youtube.com/@codeandcreate">
+                                    <img class="channel-icon" src="img/channel1.png" alt="Channel icon 1">
+                                </a>    
+                                <div class="video-text">
+                                    <a href="https://youtu.be/FwTup2v7t3k?si=krLSEjjb3UuQvOGC">
+                                       <h3 class="video-title">Learn ReactJS & Tailwind CSS v4 by Building 6 Full Projects | React 19 and Tailwind CSS 4 Tutorial</h3>
+                                    </a>    
+                                    <p class="channel-name">Code & Create </p>
+                                    <p class="channel-views">17.7k views • 2 months ago</p>
+                                </div>
+                            </div>
+                        </div>  <!--videocard 1 end here---- -->
+                        <!-- Video Card 2 -->
+                        <div class="video-card">
+                            <a href="https://youtu.be/7oKFzriZt0A?si=Qc4iSjGyUsMXFQ1Q" rel="noopener noreferrer">
+                                <div class="thumbnail">
+                                    <img src="img/thumb2.png" alt="Video thumbnail 2">
+                                </div>
+                            </a>
+                            <div class="video-info">
+                                <a href="https://www.youtube.com/@GreatStackDev">
+                                    <img class="channel-icon" src="img/channel2.png" alt="Channel icon 2">
+                                </a>    
+                                <div class="video-text">
+                                    <a href="https://youtu.be/7oKFzriZt0A?si=Qc4iSjGyUsMXFQ1Q">
+                                       <h3 class="video-title">Build and Deploy a Full Stack Social Media App Using React JS | MERN Stack Project 2025 </h3>
+                                    </a>    
+                                    <p class="channel-name">Great Stack</p>
+                                    <p class="channel-views">8.7k views • 23 hours ago</p>
+                                </div>
+                            </div>
+                        </div>  <!--videocard 2 end here---- -->
+                        <!-- Video Card 3 -->
+                        <div class="video-card">
+                            <a href="https://youtu.be/nb_fFj_0rq8?si=us7uNBkQ6SxinlUl" rel="noopener noreferrer">
+                                <div class="thumbnail">
+                                    <img src="img/thumb3.png" alt="Video thumbnail 3">
+                                </div>
+                            </a>
+                            <div class="video-info">
+                                <a href="https://www.youtube.com/@AvatarOfficial">
+                                    <img class="channel-icon" src="img/channel3.png" alt="Channel icon 3">
+                                </a>    
+                                <div class="video-text">
+                                    <a href="https://youtu.be/nb_fFj_0rq8?si=us7uNBkQ6SxinlUl">
+                                       <h3 class="video-title">Avatar:Fire and Ash | Official Trailor </h3>
+                                    </a>    
+                                    <p class="channel-name">Avatar</p>
+                                    <p class="channel-views">15M views • 4 days ago</p>
+                                </div>
+                            </div>
+                        </div>  <!--videocard 3 end here---- -->
+                        <!-- Video Card 4 -->
+                        <div class="video-card">
+                            <a href="https://youtu.be/7IKab3HcfFk?si=ZaoxF_uxqPKbqap1" rel="noopener noreferrer">
+                                <div class="thumbnail">
+                                    <img src="img/thumb4.png" alt="Video thumbnail 4">
+                                </div>
+                            </a>
+                            <div class="video-info">
+                                <a href="https://www.youtube.com/@MrBeast">
+                                    <img class="channel-icon" src="img/channel4.png" alt="Channel icon 4">
+                                </a>    
+                                <div class="video-text">
+                                    <a href="https://youtu.be/7IKab3HcfFk?si=ZaoxF_uxqPKbqap1">
+                                       <h3 class="video-title"> I Survived 50 Hours in Antarctica </h3>
+                                    </a>    
+                                    <p class="channel-name">Mr Beast</p>
+                                    <p class="channel-views">239M views • 2 years
+                                         ago</p>
+                                </div>
+                            </div>
+                        </div>  <!--videocard 4 end here---- -->
+                        <!-- Video Card 5 -->
+                        <div class="video-card">
+                            <a href="https://youtu.be/8GxfnU5gVII?si=IUQ-RN3MqmYT0Kel" rel="noopener noreferrer">
+                                <div class="thumbnail">
+                                    <img src="img/thumb5.png" alt="Video thumbnail 5">
+                                </div>
+                            </a>
+                            <div class="video-info">
+                                <a href="https://www.youtube.com/@SpiceBites">
+                                    <img class="channel-icon" src="img/channel5.png" alt="Channel icon 5">
+                                </a>    
+                                <div class="video-text">
+                                    <a href="https://youtu.be/8GxfnU5gVII?si=IUQ-RN3MqmYT0Kel">
+                                       <h3 class="video-title"> Delicious Chocolate Brownie Dessert </h3>
+                                    </a>    
+                                    <p class="channel-name">Spice Bites</p>
+                                    <p class="channel-views">24M views • 3 years ago</p>
+                                </div>
+                            </div>
+                        </div>  <!--videocard 5 end here---- -->
+                        <!-- Video Card 6 -->
+                        <div class="video-card">
+                            <a href="https://youtu.be/rb-jeCi_39U?si=D_lcMM0u5TdzXVSv" rel="noopener noreferrer">
+                                <div class="thumbnail">
+                                    <img src="img/thumb6.png" alt="Video thumbnail 6">
+                                </div>
+                            </a>
+                            <div class="video-info">
+                                <a href="https://www.youtube.com/@365DataScience">
+                                    <img class="channel-icon" src="img/channel6.png" alt="Channel icon 6">
+                                </a>    
+                                <div class="video-text">
+                                    <a href="https://youtu.be/rb-jeCi_39U?si=D_lcMM0u5TdzXVSv">
+                                       <h3 class="video-title"> Main Data Warehouse Components Explained(2025) </h3>
+                                    </a>    
+                                    <p class="channel-name">365 Data Science</p>
+                                    <p class="channel-views">1.7k views • 4 weeks ago</p>
+                                </div>
+                            </div>
+                        </div>  <!--videocard 6 end here---- -->
+                        <!-- Video Card 7 -->
+                        <div class="video-card">
+                            <a href="https://youtu.be/FwTup2v7t3k?si=krLSEjjb3UuQvOGC" rel="noopener noreferrer">
+                                <div class="thumbnail">
+                                    <img src="img/thumb7.png" alt="Video thumbnail 7">
+                                </div>
+                            </a>
+                            <div class="video-info">
+                                <a href="https://www.youtube.com/@codeandcreate">
+                                    <img class="channel-icon" src="img/channel7.png" alt="Channel icon 7">
+                                </a>    
+                                <div class="video-text">
+                                    <a href="https://youtu.be/FwTup2v7t3k?si=krLSEjjb3UuQvOGC">
+                                       <h3 class="video-title"> APIs Explained(in 4 Minutes)</h3>
+                                    </a>    
+                                    <p class="channel-name">Exponent</p>
+                                    <p class="channel-views">1.7M views • 2 years ago</p>
+
+                                </div>
+                            </div>
+                        </div>  <!--videocard 7 end here---- -->
+                        <!-- Video Card 8 -->
+                        <div class="video-card">
+                            <a href="https://youtu.be/bMgfsdYoEEo?si=wC4OsTzffXNdD1u2" rel="noopener noreferrer">
+                                <div class="thumbnail">
+                                    <img src="img/thumb8.png" alt="Video thumbnail 8">
+                                </div>
+                            </a>
+                            <div class="video-info">
+                                <a href="https://www.youtube.com/@WarnerBros">
+                                    <img class="channel-icon" src="img/channel8.png" alt="Channel icon 8">
+                                </a>    
+                                <div class="video-text">
+                                    <a href="https://youtu.be/bMgfsdYoEEo?si=wC4OsTzffXNdD1u2">
+                                       <h3 class="video-title">The Conjuring: Last Rites| Official Trailer </h3>
+                                    </a>    
+                                    <p class="channel-name">Warners Bros</p>
+                                    <p class="channel-views">11M views • 2 days ago</p>
+                                </div>
+                            </div>
+                        </div>  <!--videocard 8 end here---- -->
+                        <!-- Video Card 9 -->
+                        <div class="video-card">
+                            <a href="https://youtu.be/yISwbyAPm3c?si=mdIIB4o5YM9VPtcF" rel="noopener noreferrer">
+                                <div class="thumbnail">
+                                    <img src="img/thumb9.png" alt="Video thumbnail 9">
+                                </div>
+                            </a>
+                            <div class="video-info">
+                                <a href="https://www.youtube.com/@5MinuteCraftsPLAY">
+                                    <img class="channel-icon" src="img/channel9.png" alt="Channel icon 9">
+                                </a>    
+                                <div class="video-text">
+                                    <a href="https://youtu.be/yISwbyAPm3c?si=mdIIB4o5YM9VPtcF">
+                                       <h3 class="video-title">Simple And Delicious Egg Hacks Anyone Can Do </h3>
+                                    </a>    
+                                    <p class="channel-name">5-Minute Crafts PLAY </p>
+                                    <p class="channel-views">114k views • 11 Months ago</p>
+                                </div>
+                            </div>
+                        </div>  <!--videocard 9 end here---- -->
+                        <!-- Video Card 10 -->
+                        <div class="video-card">
+                            <a href="https://youtu.be/JAoVS-Izvh8?si=6RZF75P1Td3L3yX0" rel="noopener noreferrer">
+                                <div class="thumbnail">
+                                    <img src="img/thumb10.png" alt="Video thumbnail 10">
+                                </div>
+                            </a>
+                            <div class="video-info">
+                                <a href="https://www.youtube.com/@Vogue">
+                                    <img class="channel-icon" src="img/channel10.png" alt="Channel icon 10">
+                                </a>    
+                                <div class="video-text">
+                                    <a href="https://youtu.be/JAoVS-Izvh8?si=6RZF75P1Td3L3yX0">
+                                       <h3 class="video-title">Sofia Richie Grainge's Elegent Beauty Routine | Beauty Secrets | Vogue </h3>
+                                    </a>    
+                                    <p class="channel-name">Vouge</p>
+                                    <p class="channel-views">396k views • 9 days ago</p>
+                                </div>
+                            </div>
+                        </div>  <!--videocard 10 end here---- -->
+                        <!-- Video Card 11 -->
+                        <div class="video-card">
+                            <a href="https://youtu.be/Sq5AbWB9ZNY?si=VblpWtqcZsF2_50O" rel="noopener noreferrer">
+                                <div class="thumbnail">
+                                    <img src="img/thumb11.png" alt="Video thumbnail 11">
+                                </div>
+                            </a>
+                            <div class="video-info">
+                                <a href="https://www.youtube.com/@Quantastic">
+                                    <img class="channel-icon" src="img/channel11.png" alt="Channel icon 11">
+                                </a>    
+                                <div class="video-text">
+                                    <a href="https://youtu.be/Sq5AbWB9ZNY?si=VblpWtqcZsF2_50O">
+                                       <h3 class="video-title">Satisfying ART That Will Relax You Before Sleep | Amazing TALENT </h3>
+                                    </a>    
+                                    <p class="channel-name">Quantastic</p>
+                                    <p class="channel-views">530k views • 1 month ago</p>
+                                </div>
+                            </div>
+                        </div>  <!--videocard 11 end here---- -->
+                        <!-- Video Card 12 -->
+                        <div class="video-card">
+                            <a href="https://youtu.be/Tuw8hxrFBH8?si=S2PQgbL9Ug5iekLj" rel="noopener noreferrer">
+                                <div class="thumbnail">
+                                    <img src="img/thumb12.png" alt="Video thumbnail 12">
+                                </div>
+                            </a>
+                            <div class="video-info">
+                                <a href="https://www.youtube.com/@MotivationArk">
+                                    <img class="channel-icon" src="img/channel12.png" alt="Channel icon 12">
+                                </a>    
+                                <div class="video-text">
+                                    <a href="https://youtu.be/Tuw8hxrFBH8?si=S2PQgbL9Ug5iekLj">
+                                       <h3 class="video-title"> One of the Greatest Speeches Ever | Steve Jobs </h3>
+                                    </a>    
+                                    <p class="channel-name"> Motivation Art </p>
+                                    <p class="channel-views"> 39M views • 4 years ago  </p>
+                                </div>
+                            </div>
+                        </div>  <!--videocard 12 end here---- -->
+                        <!-- Video Card 13 -->
+                        <div class="video-card">
+                            <a href="https://youtu.be/Wwgkbq7tBjI?si=Lu05AM7yarsjF2Y8" rel="noopener noreferrer">
+                                <div class="thumbnail">
+                                    <img src="img/thumb13.png" alt="Video thumbnail 13">
+                                </div>
+                            </a>
+                            <div class="video-info">
+                                <a href="https://www.youtube.com/@MyArtShine">
+                                    <img class="channel-icon" src="img/channel13.png" alt="Channel icon 13">
+                                </a>    
+                                <div class="video-text">
+                                    <a href="https://youtu.be/Wwgkbq7tBjI?si=Lu05AM7yarsjF2Y8">
+                                       <h3 class="video-title"> 1 Hour Painting BEST Compilation|Relaxing Art Videos </h3>
+                                    </a>    
+                                    <p class="channel-name">My Art</p>
+                                    <p class="channel-views">3.9M views • 1 year ago</p>
+                                </div>
+                            </div>
+                        </div>  <!--videocard 13 end here---- -->
+                        <!-- Video Card 14 -->
+                        <div class="video-card">
+                            <a href="https://youtu.be/K1m7S6YqmfM?si=xIeaIKQFGNLXR-BO" rel="noopener noreferrer">
+                                <div class="thumbnail">
+                                    <img src="img/thumb14.png" alt="Video thumbnail 14">
+                                </div>
+                            </a>
+                            <div class="video-info">
+                                <a href="https://www.youtube.com/@SonyMusicIndia">
+                                    <img class="channel-icon" src="img/channel14.png" alt="Channel icon 14">
+                                </a>    
+                                <div class="video-text">
+                                    <a href="https://youtu.be/K1m7S6YqmfM?si=xIeaIKQFGNLXR-BO">
+                                       <h3 class="video-title"> Khulke Jeena ka - Lyrical Video | Sushant, Sanjana | Dil Bachera | Arjit Singh | A.R. Rahman </h3>
+                                    </a>    
+                                    <p class="channel-name"> Sony Music India </p>
+                                    <p class="channel-views"> 2.2M views •  7 months ago</p>
+                                </div>
+                            </div>
+                        </div>  <!--videocard 14 end here---- -->
+                        <!-- Video Card 15 -->
+                        <div class="video-card">
+                            <a href="https://youtu.be/a8m2xVRI_6o?si=2U9cje5QvK2TwLQH" rel="noopener noreferrer">
+                                <div class="thumbnail">
+                                    <img src="img/thumb15.png" alt="Video thumbnail 15">
+                                </div>
+                            </a>
+                            <div class="video-info">
+                                <a href="https://www.youtube.com/@AniClimax">
+                                    <img class="channel-icon" src="img/channel15.png" alt="Channel icon 15">
+                                </a>    
+                                <div class="video-text">
+                                    <a href="https://youtu.be/a8m2xVRI_6o?si=2U9cje5QvK2TwLQH">
+                                       <h3 class="video-title"> Ugly Demon Lord Isekai'd Himself & Pretended To Be Ordinary | Anime Recap </h3>
+                                    </a>    
+                                    <p class="channel-name">AniClimax </p>
+                                    <p class="channel-views"> 775kviews • 4 months ago</p>
+                                </div>
+                            </div>
+                        </div>  <!--videocard 15 end here---- -->
+                    </div>      <!--video container end here -->
+                </div>          <!--content end here -->
+  
+        </div> <!--Body container end here -->
+  
+     
+                
+ 
+        <!--  ------------------JavaSCript ------------------- -->
+        <script>
+            const toggleBtn = document.getElementById("menu-toggle");
+            const sidebar = document.querySelector(".sidebar");
+            const content = document.querySelector(".content");
+            const chipsBar = document.querySelector(".chips-bar");
+
+            // Function: Adjust layout based on viewport width
+function adjustForMobile() {
+  if (window.innerWidth <= 768) {
+    // Mobile: Sidebar hidden, chips full width
+    sidebar.classList.add("hidden");
+    chipsBar.classList.remove("collapsed");
+    content.classList.remove("full-width");
+  } else {
+    // Desktop: Show sidebar expanded by default
+    sidebar.classList.remove("hidden");
+  }
+}
+
+// Sidebar collapse toggle (desktop)
+toggleBtn.addEventListener("click", () => {
+  // Only toggle collapse on desktop
+  if (window.innerWidth > 768) {
+    sidebar.classList.toggle("collapsed");
+    chipsBar.classList.toggle("collapsed");
+    content.classList.toggle("full-width");
+  } else {
+    // On mobile, toggle hidden instead
+    sidebar.classList.toggle("hidden");
+  }
+});
+
+// Show more toggle
+const showMoreLink = document.querySelector('.show-more-toggle');
+const sidebarMore = document.querySelector('.sidebar-more');
+
+showMoreLink.addEventListener('click', function (e) {
+  e.preventDefault();
+  sidebarMore.classList.toggle('hidden');
+
+  if (sidebarMore.classList.contains('hidden')) {
+    showMoreLink.innerHTML = `<i class="ri-arrow-down-s-line"></i>Show more`;
+  } else {
+    showMoreLink.innerHTML = `<i class="ri-arrow-up-s-line"></i>Show less`;
+  }
+});
+
+// Chips scroll arrows
+const chipsWrapper = document.querySelector('.chips-wrapper');
+const leftBtn = document.querySelector('.scroll-btn.left');
+const rightBtn = document.querySelector('.scroll-btn.right');
+
+function updateArrows() {
+  leftBtn.classList.toggle('show', chipsWrapper.scrollLeft > 0);
+  rightBtn.classList.toggle(
+    'show',
+    chipsWrapper.scrollLeft + chipsWrapper.clientWidth < chipsWrapper.scrollWidth
+  );
+}
+
+leftBtn.addEventListener('click', () => {
+  chipsWrapper.scrollBy({ left: -200, behavior: 'smooth' });
+});
+rightBtn.addEventListener('click', () => {
+  chipsWrapper.scrollBy({ left: 200, behavior: 'smooth' });
+});
+
+// Init on load + resize
+window.addEventListener('load', () => {
+  adjustForMobile();
+  updateArrows();
+});
+window.addEventListener('resize', () => {
+  adjustForMobile();
+  updateArrows();
+});
+chipsWrapper.addEventListener('scroll', updateArrows);
+</script>
+
+
+
+    </body>
+</html>
